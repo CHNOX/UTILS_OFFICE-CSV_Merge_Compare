@@ -1,0 +1,4 @@
+{
+ "_a_che_serve": "L'indice delle pagine di questo progetto costruite con i layout di Utils: per ogni ID (il riquadro che un clic copia, in testa alla pagina) il nome della pagina, il layout, il sorgente, il file dei contenuti e la pagina locale, relativi alla radice del progetto. Lo scrivono i costruttori dei layout con Tools/layout-pagine/id_pagina.py di Utils, e lo legge l'hook dei nomi di Utils quando un ID compare in chat. Non si corregge a mano: si rigenera la pagina, o si riscrive tutto con python <Utils>/Tools/layout-pagine/id_pagina.py --ricostruisci.",
+ "pagine": {}
+}

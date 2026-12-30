@@ -1,0 +1,14 @@
+PUNTI DA CONFERMARE — UTILS_OFFICE-CSV_Merge_Compare
+Aperto all'impianto del 30/12/2026.
+
+COME FUNZIONA
+  Ogni punto ha un TAG, una sottocartella in allegati_DA_CONFERMARE\<TAG>__<slug>\ con la sua
+  SCHEDA.txt e i suoi allegati, e i campi >> RISPOSTA e >> ALLEGATO da compilare.
+  Le schede NON si rigenerano mai con uno script: sovrascriverebbe risposte gia' date.
+  Le voci nuove si aggiungono A MANO.
+
+STATO
+  [ ] aperto   [X] compilato, da verificare   [!] rilavora   [V] validato
+
+-------------------------------------------------------------------------------
+(nessun punto aperto: il progetto e' appena nato)

@@ -1,0 +1,18 @@
+{
+  "_a_che_serve": "I PUNTAMENTI di questo progetto: dove devono guardare gli strumenti di Utils quando girano qui. Lo legge Tools/progetto_locale.py di %WORK_DEV_DIR%/WORK-PRJMNG-Project_Utils_Folder. L'elenco degli strumenti sta in 0_GENERAL/1_RULES/STRUMENTI_CONDIVISI.md.",
+  "_scritto_da": "operazioni.py --sviluppo, il 30/12/2026: la forma ridotta della 0_GENERAL per un progetto che sviluppa un'app (scheda P615-4 = A di Fabio Chiodini, 21/11/2026). Da qui in avanti si mantiene a mano.",
+  "_le_chiavi_che_cominciano_per_underscore": "sono commenti: nessuno strumento le legge.",
+  "_qui_non_vanno_chiavi_ne_segreti": "Questo file entra nel repository del progetto a ogni commit. I token delle integrazioni stanno nei .env degli strumenti che li usano.",
+  "tipo_progetto": "privato_sviluppo",
+  "_tipo_progetto_perche": "Il tipo del progetto, uno di lavoro_grande, lavoro_piccolo, privato_sviluppo, privato_ruolo: decide in quale app il progetto compare (la C-P i due di lavoro, la C-P Pvt i due privati). Letto dal repository, che e' privato.",
+  "progetto_di_sviluppo": {
+    "tipo": "app",
+    "dal": "30/12/2026",
+    "_a_che_serve": "Dice agli strumenti di Utils che questo progetto sviluppa un'applicazione e non e' un progetto di lavoro per un cliente: la 0_GENERAL ha solo i file delle schede P615-4 e P615-7 (il backlog, i parametri, il rimando agli strumenti, i luoghi, il glossario con la sua mappa, l'indice delle pagine, i punti da confermare; la pagina domande e la pagina delle prove nascono alla prima domanda e alla prima prova), le soluzioni per i progetti che chiedono un progetto di sviluppo (SP-42, i tre registri FIXES.md, CODE_MAP e le fasce) si contano solo dove c'e' questo blocco, e quelle dei soli progetti di lavoro (SP-11) solo dove non c'e'."
+  },
+  "nome_progetto": "UTILS_OFFICE-CSV_Merge_Compare",
+  "ha_prjmap": false,
+  "_ha_prjmap_perche": "La mappa PrjMap (Notion, WORK_PROJECTS) e' dei progetti di lavoro: un progetto di sviluppo di un'app non ne ha una. Se un giorno l'avra', si scrive true.",
+  "cartelle_sola_lettura": [],
+  "_cartelle_sola_lettura_perche": "Nessuna cartella-fonte di un cliente: il codice dell'app e' di questo repository. Aggiungerne una la rende non scrivibile da tutti gli strumenti."
+}
